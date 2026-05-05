@@ -92,19 +92,27 @@
 
 <script>
     // Firebase Setup
-    const firebaseConfig = {
-        apiKey: "AIzaSyBBZ89AG2dl1CdzJGklV_iu7hJzwzJJhhg",
-        authDomain: "my-lite-messenger.firebaseapp.com",
-        projectId: "my-lite-messenger",
-        storageBucket: "my-lite-messenger.appspot.com",
-        messagingSenderId: "1075697497498",
-        appId: "1:1075697497498:web:f489bc914c1b6f34c37623"
-    };
+    const firebaseConfig = {const firebaseConfig = {
+  apiKey: "AIzaSyDZk7Hub5yqfvwhNZiFI8YhSZXRescEn08",
+  authDomain: "umar-khayam-messenger.firebaseapp.com",
+  databaseURL: "https://umar-khayam-messenger-default-rtdb.firebaseio.com/",
+  projectId: "umar-khayam-messenger",
+  storageBucket: "umar-khayam-messenger.firebasestorage.app",
+  messagingSenderId: "794878523928",
+  appId: "1:794878523928:web:4ca04fc04ca19124dda16d"
+};
+    apiKey: "AIzaSyDZk7Hub5yqfvwhNZiFI8YhSZXRescEn08",
+  authDomain: "umar-khayam-messenger.firebaseapp.com",
+  databaseURL: "https://umar-khayam-messenger-default-rtdb.firebaseio.com/",
+  projectId: "umar-khayam-messenger",
+  storageBucket: "umar-khayam-messenger.firebasestorage.app",
+  messagingSenderId: "794878523928",
+  appId: "1:794878523928:web:4ca04fc04ca19124dda16d"
+};
 
-    firebase.initializeApp(firebaseConfig);
-    const db = firebase.firestore();
-    const storage = firebase.storage();
-    db.enablePersistence().catch(() => {});
+firebase.initializeApp(firebaseConfig);
+const database = firebase.database();
+const storage = firebase.storage();
 
     let MY_NUM = localStorage.getItem('perm_u_phone');
     let MY_NAME = localStorage.getItem('perm_u_name');
@@ -114,7 +122,7 @@
     let isRec = false;
     let timer;
     let pendingBlob = null;
-
+https://umar-khayam-messenger-default-rtdb.firebaseio.com
     if (!MY_NUM) {
         document.getElementById('registration').style.display = 'flex';
     } else {
